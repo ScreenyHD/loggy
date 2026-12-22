@@ -1,0 +1,11 @@
+# Local Android SDK configuration template for Loggy.
+# Copy this file to `local.properties` in the repository root and set `sdk.dir`
+# to your local Android SDK installation path. `local.properties` is gitignored
+# and is normally generated automatically by Android Studio.
+#
+# Examples:
+#   Windows: sdk.dir=C\:\\Users\\<YourUsername>\\AppData\\Local\\Android\\Sdk
+#   macOS:   sdk.dir=/Users/<YourUsername>/Library/Android/sdk
+#   Linux:   sdk.dir=/home/<YourUsername>/Android/Sdk
+
+sdk.dir=/path/to/your/Android/Sdk

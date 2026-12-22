@@ -1,0 +1,37 @@
+# Android / Gradle build outputs
+build/
+app/build/
+.gradle/
+.kotlin/
+app/.cxx/
+.cxx/
+captures/
+.externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local IDE & machine configuration
+.idea/
+*.iml
+local.properties
+/local.properties
+
+# Signing keys & credentials (NEVER commit real secrets)
+keystore.properties
+*.keystore
+*.jks
+*.p12
+.env
+.env.*
+google-services.json
+
+# Scratch files & large local media recordings
+scratch/
+/*.mp4
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
